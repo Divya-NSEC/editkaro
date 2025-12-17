@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Editkaro.in | Creative Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<header class="hero">
+<h1>Editkaro.in</h1>
+<p>We craft scroll‑stopping video experiences</p>
+</header>
+
+
+<nav class="filters">
+<button class="active" data-filter="all">All</button>
+<button data-filter="short">Short‑form</button>
+<button data-filter="long">Long‑form</button>
+<button data-filter="gaming">Gaming</button>
+<button data-filter="football">Football</button>
+<button data-filter="ads">Ads</button>
+</nav>
+
+
+<section class="portfolio">
+<div class="card" data-category="short" data-video="assets/videos/short.mp4">
+<img src="short.jpeg" />
+<div class="overlay">▶</div>
+<h3>Short‑form Reel</h3>
+</div>
+
+
+<div class="card" data-category="gaming" data-video="assets/videos/gaming.mp4">
+<img src="gaming.jpeg" />
+<div class="overlay">▶</div>
+<h3>Gaming Edit</h3>
+</div>
+
+
+<div class="card" data-category="football" data-video="assets/videos/football.mp4">
+<img src="football.jpeg" />
+<div class="overlay">▶</div>
+<h3>Football Montage</h3>
+</div>
+</section>
+
+
+<!-- Video Modal -->
+<div id="modal" class="modal">
+<span id="close">×</span>
+<video id="modalVideo" controls></video>
+</div>
+
+
+<footer>
+<p>© 2025 Editkaro.in | Premium Portfolio</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
